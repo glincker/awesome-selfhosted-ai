@@ -320,6 +320,7 @@ See the [live health table](LIVE.md) for stars, last push and license per projec
 - [Whisper](https://github.com/openai/whisper) - Reference speech recognition model and inference code for multilingual transcription.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - C and C++ port of Whisper for fast transcription on CPUs, Apple Silicon, and GPUs.
 - [WhisperX](https://github.com/m-bain/whisperX) - Whisper pipeline that adds word-level timestamps and speaker diarization.
+- [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber) - Offline Windows desktop app for audio/video transcription with Qwen3-ASR or faster-whisper, exporting text and SRT.
 
 ## Vision and Multimodal
 
