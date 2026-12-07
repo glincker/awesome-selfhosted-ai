@@ -342,6 +342,7 @@ See the [live health table](LIVE.md) for stars, last push and license per projec
 New projects under 500 stars that are worth watching. They move to their category at 500 stars.
 
 - [Agentrove](https://github.com/Mng-dev-ai/agentrove) - Self-hosted workspace to run and orchestrate several AI coding agent CLIs in one place. (Coding Assistants)
+- [AudioSmith](https://github.com/hehehai/AudioSmith) - Native macOS desktop app for local text-to-speech and voice cloning on Apple Silicon. (Text-to-Speech)
 - [Basjoo](https://github.com/haoyiyin/basjoo) - Self-hosted AI customer support platform with per-knowledge-base RAG on Qdrant. (RAG and Vector Databases)
 - [flowcat](https://github.com/AreevAI/flowcat) - Self-hosted Rust runtime for real-time voice agents, shipped as a single binary. (Voice Agents)
 - [franken_ocr](https://github.com/Dicklesworthstone/franken_ocr) - CPU-only OCR engine written in Rust that runs the Unlimited-OCR vision-language model. (MIT with OpenAI and Anthropic rider) (Document AI and OCR)
