@@ -1984,5 +1984,11 @@
     "description": "Desktop agent app for local files, skills and MCP tools, with a self-hosted control plane for teams.",
     "tier": "source-available",
     "license_note": "MIT core, ee directory under separate terms"
+  },
+  {
+    "name": "Alook",
+    "repo": "alookai/alook",
+    "category": "Agents and Automation",
+    "description": "Local-first group chat where people and coding agents like Claude Code, Codex and Cursor work in shared rooms."
   }
 ]
