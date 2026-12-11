@@ -2015,5 +2015,11 @@
     "repo": "gradium-ai/xn-ptts",
     "category": "Speech and Audio",
     "description": "On-device text-to-speech with Rust inference, Python and browser bindings, and a self-hosted server."
+  },
+  {
+    "name": "SandBase Harness",
+    "repo": "sandbaseai/sandbase-harness",
+    "category": "Agents and Automation",
+    "description": "Self-hosted agent runtime with sandboxed sessions, persistent memory, audit replay, and MCP tool integration."
   }
 ]
