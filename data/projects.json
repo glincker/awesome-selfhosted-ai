@@ -1969,5 +1969,12 @@
     "category": "Image and Video Generation",
     "description": "AI video, image and music studio that runs locally on Apple Silicon Macs.",
     "rising": true
+  },
+  {
+    "name": "Off Grid AI Desktop",
+    "repo": "off-grid-ai/OGAD",
+    "category": "Home and Personal AI",
+    "description": "Desktop AI assistant for macOS, Windows and Linux: local chat, image generation, file search, MCP tools and a local API.",
+    "rising": true
   }
 ]
