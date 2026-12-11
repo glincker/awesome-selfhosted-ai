@@ -493,6 +493,12 @@
     "description": "Minimal web and desktop GUI for driving coding agents such as Codex and Claude Code."
   },
   {
+    "name": "Trina AX",
+    "repo": "trina-app/trina-ax",
+    "category": "Coding Assistants",
+    "description": "Team server that runs Claude Code and Codex on shared company files with per-person folder permissions."
+  },
+  {
     "name": "Docling",
     "repo": "docling-project/docling",
     "category": "Document AI and OCR",
@@ -1954,7 +1960,8 @@
     "name": "5dive",
     "repo": "5dive-ai/5dive",
     "category": "Agents and Automation",
-    "description": "Runs AI agents like Claude Code and Codex as Linux services on your server, sharing tasks and reviewing each other."
+    "description": "Runs AI agents like Claude Code and Codex as Linux services on your server, sharing tasks and reviewing each other.",
+    "rising": true
   },
   {
     "name": "Phosphene",
