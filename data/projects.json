@@ -493,6 +493,12 @@
     "description": "Minimal web and desktop GUI for driving coding agents such as Codex and Claude Code."
   },
   {
+    "name": "Trina AX",
+    "repo": "trina-app/trina-ax",
+    "category": "Coding Assistants",
+    "description": "Team server that runs Claude Code and Codex on shared company files with per-person folder permissions."
+  },
+  {
     "name": "Docling",
     "repo": "docling-project/docling",
     "category": "Document AI and OCR",
@@ -1955,6 +1961,7 @@
     "repo": "5dive-ai/5dive",
     "category": "Agents and Automation",
     "description": "Runs AI agents like Claude Code and Codex as Linux services on your server, sharing tasks and reviewing each other.",
+    "rising": true
   },
   {
     "name": "Phosphene",
@@ -1962,6 +1969,58 @@
     "category": "Image and Video Generation",
     "description": "AI video, image and music studio that runs locally on Apple Silicon Macs.",
     "rising": true
+  },
+  {
+    "name": "Off Grid AI Desktop",
+    "repo": "off-grid-ai/OGAD",
+    "category": "Home and Personal AI",
+    "description": "Desktop AI assistant for macOS, Windows and Linux: local chat, image generation, file search, MCP tools and a local API.",
+    "rising": true
+  },
+  {
+    "name": "OpenWork",
+    "repo": "different-ai/openwork",
+    "category": "Agents and Automation",
+    "description": "Desktop agent app for local files, skills and MCP tools, with a self-hosted control plane for teams.",
+    "tier": "source-available",
+    "license_note": "MIT core, ee directory under separate terms"
+  },
+  {
+    "name": "Alook",
+    "repo": "alookai/alook",
+    "category": "Agents and Automation",
+    "description": "Local-first group chat where people and coding agents like Claude Code, Codex and Cursor work in shared rooms."
+  },
+  {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "category": "Search and Knowledge",
+    "description": "Desktop knowledge workspace where transcription, OCR and retrieval run on your machine and answers cite the source.",
+    "rising": true
+  },
+  {
+    "name": "AgentField",
+    "repo": "Agent-Field/agentfield",
+    "category": "Agents and Automation",
+    "description": "Framework for writing agents that run as backend services, with durable runs, identity, policy and audit logs."
+  },
+  {
+    "name": "Orchestrator",
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "category": "Coding Assistants",
+    "description": "Desktop app that runs Claude Code, Codex and other coding agents in parallel git worktrees, from task to merged PR."
+  },
+  {
+    "name": "Phonon",
+    "repo": "gradium-ai/xn-ptts",
+    "category": "Speech and Audio",
+    "description": "On-device text-to-speech with Rust inference, Python and browser bindings, and a self-hosted server."
+  },
+  {
+    "name": "SandBase Harness",
+    "repo": "sandbaseai/sandbase-harness",
+    "category": "Agents and Automation",
+    "description": "Self-hosted agent runtime with sandboxed sessions, persistent memory, audit replay, and MCP tool integration."
   },
   {
     "name": "Equibles",
