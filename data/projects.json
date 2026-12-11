@@ -2028,5 +2028,11 @@
     "category": "MCP Servers and Gateways",
     "description": "MCP server that serves SEC filings, financials, 13F holdings and insider trades from a database you host.",
     "rising": true
+  },
+  {
+    "name": "kwant",
+    "repo": "alexsergivan/kwant",
+    "category": "Agents and Automation",
+    "description": "Team of AI agents with spaces, handoffs, approvals and routines in one self-hosted Rust binary."
   }
 ]
