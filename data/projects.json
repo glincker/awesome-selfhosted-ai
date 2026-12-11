@@ -1997,5 +1997,11 @@
     "category": "Search and Knowledge",
     "description": "Desktop knowledge workspace where transcription, OCR and retrieval run on your machine and answers cite the source.",
     "rising": true
+  },
+  {
+    "name": "AgentField",
+    "repo": "Agent-Field/agentfield",
+    "category": "Agents and Automation",
+    "description": "Framework for writing agents that run as backend services, with durable runs, identity, policy and audit logs."
   }
 ]
