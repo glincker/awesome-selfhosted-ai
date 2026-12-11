@@ -2003,5 +2003,11 @@
     "repo": "Agent-Field/agentfield",
     "category": "Agents and Automation",
     "description": "Framework for writing agents that run as backend services, with durable runs, identity, policy and audit logs."
+  },
+  {
+    "name": "Orchestrator",
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "category": "Coding Assistants",
+    "description": "Desktop app that runs Claude Code, Codex and other coding agents in parallel git worktrees, from task to merged PR."
   }
 ]
