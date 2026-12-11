@@ -2041,5 +2041,12 @@
     "category": "Agents and Automation",
     "description": "Self-hosted AI customer support app with a knowledge base, shared inbox, and customer feedback workflows.",
     "rising": true
+  },
+  {
+    "name": "AudioSmith",
+    "repo": "hehehai/AudioSmith",
+    "category": "Speech and Audio",
+    "description": "Native macOS app for local text-to-speech, voice cloning and transcription on Apple Silicon.",
+    "rising": true
   }
 ]
