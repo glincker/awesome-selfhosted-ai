@@ -1990,5 +1990,12 @@
     "repo": "alookai/alook",
     "category": "Agents and Automation",
     "description": "Local-first group chat where people and coding agents like Claude Code, Codex and Cursor work in shared rooms."
+  },
+  {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "category": "Search and Knowledge",
+    "description": "Desktop knowledge workspace where transcription, OCR and retrieval run on your machine and answers cite the source.",
+    "rising": true
   }
 ]
