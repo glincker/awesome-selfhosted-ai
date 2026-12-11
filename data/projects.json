@@ -2048,5 +2048,78 @@
     "category": "Speech and Audio",
     "description": "Native macOS app for local text-to-speech, voice cloning and transcription on Apple Silicon.",
     "rising": true
+  },
+  {
+    "name": "Verre",
+    "repo": "EveningStudy/verre",
+    "category": "Agents and Automation",
+    "description": "Desktop app and self-hostable web server that puts coding agent CLIs like Claude Code and Codex in one interface.",
+    "rising": true
+  },
+  {
+    "name": "EasyShell",
+    "repo": "easyshell-ai/easyshell",
+    "category": "Agents and Automation",
+    "description": "Linux operations workspace that investigates host issues from inventory and runbooks and proposes changes for review.",
+    "rising": true
+  },
+  {
+    "name": "intentic",
+    "repo": "intentic/intentic",
+    "category": "Coding Assistants",
+    "description": "Workspace that runs coding agents in Docker sandboxes on your own machine, one git worktree per agent.",
+    "rising": true
+  },
+  {
+    "name": "AnyModelBot",
+    "repo": "modelflare-ai/AnyModelBot",
+    "category": "Agents and Automation",
+    "description": "Personal AI agent app with reusable skills and workspaces, deployable with Docker and your own model provider."
+  },
+  {
+    "name": "HomeLab Monitor",
+    "repo": "SikamikanikoBG/homelab-monitor",
+    "category": "Observability and Evals",
+    "description": "One-page dashboard for GPU use, tokens per second, power cost and uptime, with a read-only MCP server.",
+    "rising": true
+  },
+  {
+    "name": "Agent Barn",
+    "repo": "aai-labs/agent-barn",
+    "category": "Agents and Automation",
+    "description": "Control plane that runs agent runtimes on your Kubernetes cluster and records conversations, tool calls and costs.",
+    "rising": true
+  },
+  {
+    "name": "Orkas",
+    "repo": "Orkas-AI/Orkas",
+    "category": "Agents and Automation",
+    "description": "Desktop workspace that turns goals into tasks and coordinates specialist agents around local project files."
+  },
+  {
+    "name": "easi.run",
+    "repo": "julianosig/easi.run",
+    "category": "Agents and Automation",
+    "description": "Self-hosted Chrome sessions for agents over MCP or REST, with live viewing and human takeover.",
+    "rising": true
+  },
+  {
+    "name": "Deft",
+    "repo": "Maneek21/Deft",
+    "category": "Agents and Automation",
+    "description": "Team workspace for chat, tasks and docs on Docker Compose, extensible with coding agents."
+  },
+  {
+    "name": "ClickHouse Loom",
+    "repo": "ClickHouse/loom",
+    "category": "MCP Servers and Gateways",
+    "description": "Agent memory, document search and a code index served over MCP and HTTP from your own server.",
+    "rising": true
+  },
+  {
+    "name": "Rapid-MLX",
+    "repo": "raullenchai/Rapid-MLX",
+    "category": "LLM Runtimes and Inference",
+    "description": "Local LLM server for Apple Silicon with OpenAI and Anthropic compatible APIs and continuous batching."
   }
 ]
