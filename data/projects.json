@@ -493,6 +493,12 @@
     "description": "Minimal web and desktop GUI for driving coding agents such as Codex and Claude Code."
   },
   {
+    "name": "Trina AX",
+    "repo": "trina-app/trina-ax",
+    "category": "Coding Assistants",
+    "description": "Team server that runs Claude Code and Codex on shared company files with per-person folder permissions."
+  },
+  {
     "name": "Docling",
     "repo": "docling-project/docling",
     "category": "Document AI and OCR",
