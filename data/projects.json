@@ -2034,5 +2034,12 @@
     "repo": "alexsergivan/kwant",
     "category": "Agents and Automation",
     "description": "Team of AI agents with spaces, handoffs, approvals and routines in one self-hosted Rust binary."
+  },
+  {
+    "name": "FeedLog",
+    "repo": "linkcraftstudio/feedlog",
+    "category": "Agents and Automation",
+    "description": "Self-hosted AI customer support app with a knowledge base, shared inbox, and customer feedback workflows.",
+    "rising": true
   }
 ]
