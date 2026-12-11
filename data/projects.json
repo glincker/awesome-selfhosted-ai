@@ -2009,5 +2009,11 @@
     "repo": "OrchestratorInc/agent-orchestrator",
     "category": "Coding Assistants",
     "description": "Desktop app that runs Claude Code, Codex and other coding agents in parallel git worktrees, from task to merged PR."
+  },
+  {
+    "name": "Phonon",
+    "repo": "gradium-ai/xn-ptts",
+    "category": "Speech and Audio",
+    "description": "On-device text-to-speech with Rust inference, Python and browser bindings, and a self-hosted server."
   }
 ]
