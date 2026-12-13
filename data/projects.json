@@ -2121,5 +2121,12 @@
     "repo": "raullenchai/Rapid-MLX",
     "category": "LLM Runtimes and Inference",
     "description": "Local LLM server for Apple Silicon with OpenAI and Anthropic compatible APIs and continuous batching."
+  },
+  {
+    "name": "VeritasGraph",
+    "repo": "bibinprathap/VeritasGraph",
+    "category": "RAG and Vector Databases",
+    "description": "Local GraphRAG framework with governed knowledge graphs, source-checked citations, abstention and MCP integration.",
+    "rising": true
   }
 ]
