@@ -380,6 +380,7 @@ New projects under 500 stars that are worth watching. They move to their categor
 - [Myna](https://github.com/canonical/myna) - Lightweight speech-to-text desktop application for Ubuntu. (Speech and Audio)
 - [Nyro](https://github.com/nyroway/nyro) - Self-hosted AI gateway that lets coding CLIs and SDKs call any model provider. (Model Gateways and Routers)
 - [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Desktop AI assistant for macOS, Windows and Linux: local chat, image generation, file search, MCP tools and a local API. (Home and Personal AI)
+- [Ollama-Turbo-RTX](https://github.com/Masterm3u/Ollama-Turbo-RTX) - 1-click Windows RTX optimizer and benchmark tool for Ollama (enables Flash Attention + Q8 KV cache, +29% speed and -50% VRAM). (LLM Runtimes and Inference)
 - [openasr](https://github.com/QuintinShaw/openasr) - Local-first speech-to-text command line tool that runs without cloud services or telemetry. (Speech and Audio)
 - [PMetal](https://github.com/Epistates/pmetal) - Apple Silicon framework for local LLM inference and LoRA or QLoRA fine-tuning. (Fine-Tuning and Training)
 - [ScribeCrate](https://github.com/hwdsl2/scribecrate) - Self-hosted Whisper speech-to-text server powered by faster-whisper. (Speech and Audio)
