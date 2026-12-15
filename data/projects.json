@@ -1117,6 +1117,13 @@
     "description": "C-based MCP server that indexes repositories into local type-resolved knowledge graphs."
   },
   {
+    "name": "decision-cascade",
+    "repo": "slavabars/decision-cascade",
+    "category": "MCP Servers and Gateways",
+    "description": "Self-hosted decision engine returning typed, calibrated probabilities with a cheap-to-strong cascade.",
+    "rising": true
+  },
+  {
     "name": "DesktopCommander MCP",
     "repo": "wonderwhy-er/DesktopCommanderMCP",
     "category": "MCP Servers and Gateways",
