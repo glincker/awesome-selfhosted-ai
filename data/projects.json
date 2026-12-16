@@ -2128,5 +2128,12 @@
     "category": "RAG and Vector Databases",
     "description": "Local GraphRAG framework with governed knowledge graphs, source-checked citations, abstention and MCP integration.",
     "rising": true
+  },
+  {
+    "name": "AgentLeak",
+    "repo": "yagobski/agentleak",
+    "category": "Observability and Evals",
+    "description": "Local privacy testing for AI agents that finds personal data and secrets leaked through tool calls, memory and logs.",
+    "rising": true
   }
 ]
