@@ -2128,5 +2128,13 @@
     "category": "RAG and Vector Databases",
     "description": "Local GraphRAG framework with governed knowledge graphs, source-checked citations, abstention and MCP integration.",
     "rising": true
+  },
+  {
+    "name": "traceroot",
+    "repo": "traceroot-ai/traceroot",
+    "category": "Observability and Evals",
+    "description": "Traces AI agent runs, checks production traces with LLM-judge detectors and runs offline evals.",
+    "tier": "source-available",
+    "license_note": "Apache-2.0 core, ee/ directories under their own license"
   }
 ]
