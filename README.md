@@ -217,6 +217,7 @@ See the [live health table](LIVE.md) for stars, last push and license per projec
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - MCP server that lets coding agents control and inspect a local Chrome instance via DevTools.
 - [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) - Local AST-aware code search CLI and MCP server backed by an embedded SQLite index.
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - C-based MCP server that indexes repositories into local type-resolved knowledge graphs.
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Self-hosted ~8 MB Rust MCP daemon and MV3 Chrome bridge for signed-in background tab automation, OS desktop accessibility, persistent PTYs, and filesystem control.
 - [DesktopCommander MCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) - MCP server that gives AI clients terminal control, file search, and diff-based file editing.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Runs MCP servers in isolated containers and exposes them to clients through one gateway.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients.
