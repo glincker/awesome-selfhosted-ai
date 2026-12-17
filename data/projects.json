@@ -2134,5 +2134,11 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "Locals",
+    "repo": "Generated-Computers/Locals",
+    "category": "LLM Runtimes and Inference",
+    "description": "Local LLM server for Apple Silicon that runs many agents at once, with OpenAI, Anthropic and Ollama compatible APIs."
   }
 ]
