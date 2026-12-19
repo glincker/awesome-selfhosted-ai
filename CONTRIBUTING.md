@@ -25,6 +25,10 @@ The list is generated. Edit `data/projects.json`, never `README.md`.
 
 CI checks the schema, duplicates, and that the new repo exists, is not archived and meets the star floor. Stars, last push and status are filled in by the weekly job, so do not add them.
 
+## Translations
+
+`README.id.md` (Bahasa Indonesia) is generated from `data/i18n/id.json` by `scripts/localize.mjs`, which runs after the weekly refresh. To fix or add a translation, edit `data/i18n/id.json`: `descriptions` is keyed by `owner/name`, and `categories` is keyed by the English category name. Entries without a translation fall back to the English text, so the file can lag behind the list without breaking the weekly job.
+
 ## What gets removed
 
 The weekly job moves a project to Unmaintained when it is archived, deleted, or has no push for more than a year. It returns on its own when it is active again.

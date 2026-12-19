@@ -1,6 +1,6 @@
 // Weekly refresh: read data/projects.json, pull repo health from the GitHub API,
 // write data/health.json and regenerate README.md. Thresholds come from env.
-import { readFileSync, writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs'
 
 const ACTIVE_DAYS = Number(process.env.ACTIVE_DAYS)
 const SLOW_DAYS = Number(process.env.SLOW_DAYS)
@@ -109,8 +109,16 @@ const totalStars = alive.reduce((n, p) => n + (health[p.repo].stars ?? 0), 0)
 const activeCount = alive.filter((p) => health[p.repo].status === 'active').length
 const today = new Date().toISOString().slice(0, 10)
 const count = (c) => open.filter((p) => p.category === c).length
+const locales = existsSync('data/i18n')
+  ? readdirSync('data/i18n')
+      .filter((f) => f.endsWith('.json') && !f.includes('.mt.'))
+      .map((f) => JSON.parse(readFileSync(`data/i18n/${f}`, 'utf8')))
+  : []
+const languageLine = `**English**${locales.map((l) => ` | [${l.language}](${l.file})`).join('')}`
 
 let out = `# Awesome Self-Hosted AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+${languageLine}
 
 > Open-source AI you can run on your own hardware or server.
 
