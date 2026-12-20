@@ -2128,5 +2128,11 @@
     "category": "RAG and Vector Databases",
     "description": "Local GraphRAG framework with governed knowledge graphs, source-checked citations, abstention and MCP integration.",
     "rising": true
+  },
+  {
+    "name": "AgentBox",
+    "repo": "madarco/agentbox",
+    "category": "Coding Assistants",
+    "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
   }
 ]
