@@ -346,6 +346,12 @@
     "description": "VS Code agent that plans and edits code using model API keys you supply."
   },
   {
+    "name": "CodeNomad",
+    "repo": "NeuralNomadsAI/CodeNomad",
+    "category": "Coding Assistants",
+    "description": "Native Rust desktop, web, and mobile client for OpenCode V2 with multi-agent Missions and paired HTTPS remote access."
+  },
+  {
     "name": "Codex CLI",
     "repo": "openai/codex",
     "category": "Coding Assistants",
