@@ -34,6 +34,7 @@ jobs:
       - run: node scripts/update.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: node scripts/localize.mjs
       - name: Commit, open PR and merge when data changed
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
