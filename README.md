@@ -3,11 +3,13 @@
 <a href="https://github.com/glincker/awesome-selfhosted-ai">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-dark.svg">
-    <img src="assets/lockup-light.svg" alt="Awesome Self-Hosted AI, an Active Awesome list by GLINR Studios" height="96">
+    <img src="assets/lockup-light.svg" alt="Active Awesome list by GLINR Studios" height="40">
   </picture>
 </a>
 
-**Open-source AI you can run on your own hardware or server.**
+# Awesome Self-Hosted AI
+
+Open-source AI you can run on your own hardware or server.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Projects](https://img.shields.io/badge/projects-331-E8650A?style=flat-square)](#contents)
