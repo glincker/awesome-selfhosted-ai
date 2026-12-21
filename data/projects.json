@@ -2134,5 +2134,11 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "RocketRide",
+    "repo": "rocketride-org/rocketride-server",
+    "category": "Agents and Automation",
+    "description": "Open source AI meta-harness: build, test and run AI agents in production, with any model."
   }
 ]
