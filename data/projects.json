@@ -2134,5 +2134,11 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "Mainplane",
+    "repo": "mainplane-ai/mainplane",
+    "category": "Agents and Automation",
+    "description": "Agent harness and multi-machine workspace that orchestrates bots on your own machines with your own subscriptions."
   }
 ]
