@@ -127,13 +127,16 @@ Open-source AI you can run on your own hardware or server.
 [![Projects](https://img.shields.io/badge/projects-${alive.length}-E8650A?style=flat-square)](#contents)
 [![Active](https://img.shields.io/badge/active_in_${ACTIVE_DAYS}d-${Math.round((activeCount / alive.length) * 100)}%25-brightgreen?style=flat-square)](LIVE.md)
 [![Stars](https://img.shields.io/badge/combined_stars-${fmt(totalStars)}-E8650A?style=flat-square)](LIVE.md)
+[![Unmaintained](https://img.shields.io/badge/unmaintained-${dead.length + retired.length}-lightgrey?style=flat-square)](UNMAINTAINED.md)
+[![Last commit](https://img.shields.io/github/last-commit/glincker/awesome-selfhosted-ai?style=flat-square&color=E8650A)](https://github.com/glincker/awesome-selfhosted-ai/commits/main)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Refreshed](https://img.shields.io/badge/refreshed-${today.replaceAll('-', '--')}-blue?style=flat-square)](LIVE.md)
 
 [Contents](#contents) · [Live health table](LIVE.md) · [Unmaintained](UNMAINTAINED.md) · [Submit a project](CONTRIBUTING.md)
 
-</div>
-
 ${alive.length} projects across local LLMs, chat interfaces, agents, MCP servers, RAG, speech and image generation. A weekly job checks every project against the GitHub API. Anything archived, deleted or silent for over a year moves to [UNMAINTAINED.md](UNMAINTAINED.md), so the list does not rot.
+
+</div>
 
 ## Contents
 
