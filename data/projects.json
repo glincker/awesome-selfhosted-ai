@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "Mirabase",
+    "repo": "mirabase/mirabase",
+    "category": "RAG and Vector Databases",
+    "description": "Context system that compiles versioned files, searchable knowledge, and memory into cited context for agents over MCP.",
+    "rising": true
   }
 ]
