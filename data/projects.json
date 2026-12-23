@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "Threebot",
+    "repo": "swk-tools/threebot",
+    "category": "Home and Personal AI",
+    "description": "Self-hosted personal AI agents on T3 Code with Markdown memory, scheduled routines, encrypted vault and mobile PWA.",
+    "rising": true
   }
 ]
