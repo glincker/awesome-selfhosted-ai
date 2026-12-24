@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "Patzer",
+    "repo": "SikamikanikoBG/patzer",
+    "category": "Home and Personal AI",
+    "description": "Self-hosted chess coach that reviews your Chess.com and Lichess games with Stockfish plus your own local LLM.",
+    "rising": true
   }
 ]
