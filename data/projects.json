@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "ViralMint",
+    "repo": "openclaw-easy/ViralMint",
+    "category": "Image and Video Generation",
+    "description": "Desktop app that cuts long videos into captioned shorts and builds narrated videos, with local Whisper and MCP tools.",
+    "rising": true
   }
 ]
