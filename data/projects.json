@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "Kaeso",
+    "repo": "logicplanes/kaeso",
+    "category": "Model Gateways and Routers",
+    "description": "Self-hosted Rust gateway with one API for OpenAI, Anthropic, Gemini and local models.",
+    "rising": true
   }
 ]
