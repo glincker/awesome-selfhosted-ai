@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "OvertChat",
+    "repo": "yoloyash/overtchat",
+    "category": "Chat Interfaces",
+    "description": "Self-hosted chat app for local and cloud LLMs, with web search, voice, coding agents, and iOS and Android apps.",
+    "rising": true
   }
 ]
