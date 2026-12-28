@@ -2134,5 +2134,11 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "MyAgents",
+    "repo": "hAcKlyc/MyAgents",
+    "category": "Coding Assistants",
+    "description": "Local-first Tauri desktop workbench for Claude Code, Codex, DeepSeek Harness, MCP tools, and script-gated tasks."
   }
 ]
