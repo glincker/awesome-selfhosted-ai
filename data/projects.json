@@ -2134,5 +2134,11 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "LangChain",
+    "repo": "langchain-ai/langchain",
+    "category": "Agents and Automation",
+    "description": "Framework for building LLM applications and agents with composable chains, tools and integrations."
   }
 ]
