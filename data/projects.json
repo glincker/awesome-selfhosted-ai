@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "HobStack",
+    "repo": "HobStack/hobstack",
+    "category": "Coding Assistants",
+    "description": "Runs teams of Claude Code agents from a local browser task board, with a lead, specialists and reviewers.",
+    "rising": true
   }
 ]
