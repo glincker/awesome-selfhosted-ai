@@ -2134,5 +2134,14 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "Manor AI",
+    "repo": "manor-os/manor-ai",
+    "category": "Agents and Automation",
+    "description": "AI agent workspaces for businesses; try in the cloud or run locally with Docker Compose.",
+    "rising": true,
+    "tier": "source-available",
+    "license_note": "Custom license, see repository"
   }
 ]
