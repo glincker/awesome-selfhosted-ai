@@ -2235,5 +2235,11 @@
     "category": "RAG and Vector Databases",
     "description": "Context system that compiles versioned files, searchable knowledge, and memory into cited context for agents over MCP.",
     "rising": true
+  },
+  {
+    "name": "Locals",
+    "repo": "Generated-Computers/Locals",
+    "category": "LLM Runtimes and Inference",
+    "description": "Local LLM server for Apple Silicon that runs many agents at once, with OpenAI, Anthropic and Ollama compatible APIs."
   }
 ]
