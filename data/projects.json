@@ -2228,5 +2228,12 @@
     "category": "Home and Personal AI",
     "description": "Self-hosted personal AI agents on T3 Code with Markdown memory, scheduled routines, encrypted vault and mobile PWA.",
     "rising": true
+  },
+  {
+    "name": "Mirabase",
+    "repo": "mirabase/mirabase",
+    "category": "RAG and Vector Databases",
+    "description": "Context system that compiles versioned files, searchable knowledge, and memory into cited context for agents over MCP.",
+    "rising": true
   }
 ]
