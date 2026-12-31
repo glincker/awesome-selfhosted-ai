@@ -1,32 +1,50 @@
-# Awesome Self-Hosted AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<div align="center">
 
-> Open-source AI you can run on your own hardware or server.
+<a href="https://github.com/glincker/awesome-selfhosted-ai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-dark.svg">
+    <img src="assets/lockup-light.svg" alt="Active Awesome list by GLINR Studios" height="40">
+  </picture>
+</a>
 
-332 projects across local LLMs, chat interfaces, agents, MCP servers, RAG, speech and image generation. A weekly job checks every project against the GitHub API, and anything archived, deleted or silent for over a year moves to [UNMAINTAINED.md](UNMAINTAINED.md).
+# Awesome Self-Hosted AI
 
-**332** projects | **320** active in the last 90 days | **11.1M** combined stars | **7** unmaintained | refreshed 2026-12-14
+Open-source AI you can run on your own hardware or server.
 
-See the [live health table](LIVE.md) for stars, last push and license per project.
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Projects](https://img.shields.io/badge/projects-331-E8650A?style=flat-square)](#contents)
+[![Active](https://img.shields.io/badge/active_in_90d-96%25-brightgreen?style=flat-square)](LIVE.md)
+[![Stars](https://img.shields.io/badge/combined_stars-11.3M-E8650A?style=flat-square)](LIVE.md)
+[![Unmaintained](https://img.shields.io/badge/unmaintained-9-lightgrey?style=flat-square)](UNMAINTAINED.md)
+[![Last commit](https://img.shields.io/github/last-commit/glincker/awesome-selfhosted-ai?style=flat-square&color=E8650A)](https://github.com/glincker/awesome-selfhosted-ai/commits/main)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+[![Refreshed](https://img.shields.io/badge/refreshed-2026--12--28-blue?style=flat-square)](LIVE.md)
+
+[Contents](#contents) · [Live health table](LIVE.md) · [Unmaintained](UNMAINTAINED.md) · [Submit a project](CONTRIBUTING.md)
+
+331 projects across local LLMs, chat interfaces, agents, MCP servers, RAG, speech and image generation. A weekly job checks every project against the GitHub API. Anything archived, deleted or silent for over a year moves to [UNMAINTAINED.md](UNMAINTAINED.md), so the list does not rot.
+
+</div>
 
 ## Contents
 
 - [Agents and Automation](#agents-and-automation) (34)
 - [Chat Interfaces](#chat-interfaces) (11)
-- [Coding Assistants](#coding-assistants) (27)
+- [Coding Assistants](#coding-assistants) (28)
 - [Document AI and OCR](#document-ai-and-ocr) (10)
 - [Fine-Tuning and Training](#finetuning-and-training) (10)
 - [Home and Personal AI](#home-and-personal-ai) (13)
 - [Image and Video Generation](#image-and-video-generation) (13)
 - [LLM Runtimes and Inference](#llm-runtimes-and-inference) (38)
 - [MCP Servers and Gateways](#mcp-servers-and-gateways) (21)
-- [Model Gateways and Routers](#model-gateways-and-routers) (11)
+- [Model Gateways and Routers](#model-gateways-and-routers) (12)
 - [Observability and Evals](#observability-and-evals) (19)
 - [RAG and Vector Databases](#rag-and-vector-databases) (24)
 - [Search and Knowledge](#search-and-knowledge) (14)
 - [Speech and Audio](#speech-and-audio) (16)
 - [Vision and Multimodal](#vision-and-multimodal) (5)
 - [Voice Agents](#voice-agents) (5)
-- [Rising](#rising) (35)
+- [Rising](#rising) (32)
 - [Source-Available](#source-available) (26)
 
 ## Agents and Automation
@@ -82,6 +100,7 @@ See the [live health table](LIVE.md) for stars, last push and license per projec
 
 ## Coding Assistants
 
+- [AgentBox](https://github.com/madarco/agentbox) - Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM.
 - [AiderDesk](https://github.com/hotovo/aider-desk) - Desktop app that wraps the Aider coding assistant with a UI, agent mode and MCP support.
 - [Archon](https://github.com/coleam00/Archon) - YAML-defined workflow engine that makes coding agent processes repeatable from planning to validation.
 - [Claude Code Local](https://github.com/nicedreamzapp/claude-code-local) - MLX server exposing the Anthropic Messages API so the Claude Code CLI can run against local models on Apple Silicon.
@@ -218,9 +237,9 @@ See the [live health table](LIVE.md) for stars, last push and license per projec
 - [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) - Local AST-aware code search CLI and MCP server backed by an embedded SQLite index.
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - C-based MCP server that indexes repositories into local type-resolved knowledge graphs.
 - [DesktopCommander MCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) - MCP server that gives AI clients terminal control, file search, and diff-based file editing.
-- [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Runs MCP servers in isolated containers and exposes them to clients through one gateway.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients.
 - [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - Official MCP server for Firecrawl search, scrape, crawl and extraction, with Docker and self-hosted support.
+- [fxhoudinimcp](https://github.com/healkeiser/fxhoudinimcp) - MCP server that exposes SideFX Houdini scene control to AI agents.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Official MCP server exposing GitHub repositories, issues, and pull requests to AI clients.
 - [Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp) - MCP server and CLI for querying Korea's official statutes, precedents and administrative rules.
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - Blender add-on and MCP server that lets LLM agents create and modify 3D scenes.
@@ -246,6 +265,7 @@ See the [live health table](LIVE.md) for stars, last push and license per projec
 - [New API](https://github.com/QuantumNous/new-api) - AI model gateway that fronts many upstream providers behind one key with quotas and billing.
 - [optillm](https://github.com/algorithmicsuperintelligence/optillm) - Optimizing inference proxy that adds routing, load balancing and failover across multiple LLM providers.
 - [Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) - Rust proxy that routes traffic across LLM providers while keeping OpenAI and Anthropic API compatibility.
+- [YoloRouter](https://github.com/yolorouter/yolorouter) - Self-hosted OpenAI-compatible LLM gateway with provider failover and key rotation.
 
 ## Observability and Evals
 
@@ -354,7 +374,6 @@ New projects under 500 stars that are worth watching. They move to their categor
 
 - [5dive](https://github.com/5dive-ai/5dive) - Runs AI agents like Claude Code and Codex as Linux services on your server, sharing tasks and reviewing each other. (Agents and Automation)
 - [Agent Barn](https://github.com/aai-labs/agent-barn) - Control plane that runs agent runtimes on your Kubernetes cluster and records conversations, tool calls and costs. (Agents and Automation)
-- [Agentrove](https://github.com/Mng-dev-ai/agentrove) - Self-hosted workspace to run and orchestrate several AI coding agent CLIs in one place. (Coding Assistants)
 - [AudioSmith](https://github.com/hehehai/AudioSmith) - Native macOS app for local text-to-speech, voice cloning and transcription on Apple Silicon. (Speech and Audio)
 - [Basjoo](https://github.com/haoyiyin/basjoo) - Self-hosted AI customer support platform with per-knowledge-base RAG on Qdrant. (RAG and Vector Databases)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Agent memory, document search and a code index served over MCP and HTTP from your own server. (MCP Servers and Gateways)
@@ -364,7 +383,6 @@ New projects under 500 stars that are worth watching. They move to their categor
 - [FeedLog](https://github.com/linkcraftstudio/feedlog) - Self-hosted AI customer support app with a knowledge base, shared inbox, and customer feedback workflows. (Agents and Automation)
 - [flowcat](https://github.com/AreevAI/flowcat) - Self-hosted Rust runtime for real-time voice agents, shipped as a single binary. (Voice Agents)
 - [franken_ocr](https://github.com/Dicklesworthstone/franken_ocr) - CPU-only OCR engine written in Rust that runs the Unlimited-OCR vision-language model. (MIT with OpenAI and Anthropic rider) (Document AI and OCR)
-- [fxhoudinimcp](https://github.com/healkeiser/fxhoudinimcp) - MCP server that exposes SideFX Houdini scene control to AI agents. (MCP Servers and Gateways)
 - [Guaardvark](https://github.com/guaardvark/guaardvark) - Self-hosted AI studio on your own GPU for chatting with your files and running agents. (Agents and Automation)
 - [gyotaku](https://github.com/xevrion/gyotaku) - Offline Linux app that searches your screenshots by the text inside them. (Search and Knowledge)
 - [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - One-page dashboard for GPU use, tokens per second, power cost and uptime, with a read-only MCP server. (Observability and Evals)
@@ -385,7 +403,6 @@ New projects under 500 stars that are worth watching. They move to their categor
 - [ScribeCrate](https://github.com/hwdsl2/scribecrate) - Self-hosted Whisper speech-to-text server powered by faster-whisper. (Speech and Audio)
 - [Verre](https://github.com/EveningStudy/verre) - Desktop app and self-hostable web server that puts coding agent CLIs like Claude Code and Codex in one interface. (Agents and Automation)
 - [VoicEra](https://github.com/COSS-India/VoicEra) - Voice AI building block with telephony integration and real-time speech processing. (Voice Agents)
-- [YoloRouter](https://github.com/yolorouter/yolorouter) - Self-hosted OpenAI-compatible LLM gateway with provider failover and key rotation. (Model Gateways and Routers)
 - [zx-bench](https://github.com/suncityldp/zx-bench) - Local LLM benchmarking platform with versioned datasets and deterministic scoring. (Observability and Evals)
 
 ## Source-Available
