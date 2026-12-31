@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "Android Phone Bridge",
+    "repo": "hsd221/android-phone-bridge",
+    "category": "MCP Servers and Gateways",
+    "description": "Self-hosted MCP bridge giving AI agents Android 11+ screen context and UI actions over outbound WebSocket without root.",
+    "rising": true
   }
 ]
