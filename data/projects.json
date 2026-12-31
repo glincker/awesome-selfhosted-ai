@@ -2221,5 +2221,12 @@
     "category": "Home and Personal AI",
     "description": "Self-hosted chess coach that reviews your Chess.com and Lichess games with Stockfish plus your own local LLM.",
     "rising": true
+  },
+  {
+    "name": "Threebot",
+    "repo": "swk-tools/threebot",
+    "category": "Home and Personal AI",
+    "description": "Self-hosted personal AI agents on T3 Code with Markdown memory, scheduled routines, encrypted vault and mobile PWA.",
+    "rising": true
   }
 ]
