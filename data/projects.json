@@ -346,6 +346,12 @@
     "description": "VS Code agent that plans and edits code using model API keys you supply."
   },
   {
+    "name": "CodeNomad",
+    "repo": "NeuralNomadsAI/CodeNomad",
+    "category": "Coding Assistants",
+    "description": "Native Rust desktop, web, and mobile client for OpenCode V2 with multi-agent Missions and paired HTTPS remote access."
+  },
+  {
     "name": "Codex CLI",
     "repo": "openai/codex",
     "category": "Coding Assistants",
@@ -1115,6 +1121,13 @@
     "repo": "DeusData/codebase-memory-mcp",
     "category": "MCP Servers and Gateways",
     "description": "C-based MCP server that indexes repositories into local type-resolved knowledge graphs."
+  },
+  {
+    "name": "decision-cascade",
+    "repo": "slavabars/decision-cascade",
+    "category": "MCP Servers and Gateways",
+    "description": "Self-hosted decision engine returning typed, calibrated probabilities with a cheap-to-strong cascade.",
+    "rising": true
   },
   {
     "name": "DesktopCommander MCP",
@@ -2130,10 +2143,70 @@
     "rising": true
   },
   {
+    "name": "traceroot",
+    "repo": "traceroot-ai/traceroot",
+    "category": "Observability and Evals",
+    "description": "Traces AI agent runs, checks production traces with LLM-judge detectors and runs offline evals.",
+    "tier": "source-available",
+    "license_note": "Apache-2.0 core, ee/ directories under their own license"
+  },
+  {
     "name": "AgentBox",
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "AISIX",
+    "repo": "api7/aisix",
+    "category": "Model Gateways and Routers",
+    "description": "Self-hosted Rust gateway that routes model requests across providers with failover and token limits.",
+    "rising": true
+  },
+  {
+    "name": "RocketRide",
+    "repo": "rocketride-org/rocketride-server",
+    "category": "Agents and Automation",
+    "description": "Open source AI meta-harness: build, test and run AI agents in production, with any model."
+  },
+  {
+    "name": "MyAgents",
+    "repo": "hAcKlyc/MyAgents",
+    "category": "Coding Assistants",
+    "description": "Local-first Tauri desktop workbench for Claude Code, Codex, DeepSeek Harness, MCP tools, and script-gated tasks."
+  },
+  {
+    "name": "Mainplane",
+    "repo": "mainplane-ai/mainplane",
+    "category": "Agents and Automation",
+    "description": "Agent harness and multi-machine workspace that orchestrates bots on your own machines with your own subscriptions."
+  },
+  {
+    "name": "LangChain",
+    "repo": "langchain-ai/langchain",
+    "category": "Agents and Automation",
+    "description": "Framework for building LLM applications and agents with composable chains, tools and integrations."
+  },
+  {
+    "name": "HobStack",
+    "repo": "HobStack/hobstack",
+    "category": "Coding Assistants",
+    "description": "Runs teams of Claude Code agents from a local browser task board, with a lead, specialists and reviewers.",
+    "rising": true
+  },
+  {
+    "name": "Kaeso",
+    "repo": "logicplanes/kaeso",
+    "category": "Model Gateways and Routers",
+    "description": "Self-hosted Rust gateway with one API for OpenAI, Anthropic, Gemini and local models.",
+    "rising": true
+  },
+  {
+    "name": "OvertChat",
+    "repo": "yoloyash/overtchat",
+    "category": "Chat Interfaces",
+    "description": "Self-hosted chat app for local and cloud LLMs, with web search, voice, coding agents, and iOS and Android apps.",
+    "rising": true
   },
   {
     "name": "ViralMint",
