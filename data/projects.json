@@ -2241,5 +2241,11 @@
     "repo": "Generated-Computers/Locals",
     "category": "LLM Runtimes and Inference",
     "description": "Local LLM server for Apple Silicon that runs many agents at once, with OpenAI, Anthropic and Ollama compatible APIs."
+  },
+  {
+    "name": "Archify",
+    "repo": "tt-a1i/archify",
+    "category": "MCP Servers and Gateways",
+    "description": "Local stdio MCP server and agent skill for interactive HTML architecture diagrams and static code analysis."
   }
 ]
