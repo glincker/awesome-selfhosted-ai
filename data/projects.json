@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "9RouterX",
+    "repo": "yanstd888/9routerx",
+    "category": "Model Gateways and Routers",
+    "description": "Self-hosted LLM gateway in one Go binary, with provider failover and per-key budgets.",
+    "rising": true
   }
 ]
