@@ -2241,5 +2241,12 @@
     "repo": "Generated-Computers/Locals",
     "category": "LLM Runtimes and Inference",
     "description": "Local LLM server for Apple Silicon that runs many agents at once, with OpenAI, Anthropic and Ollama compatible APIs."
+  },
+  {
+    "name": "ClickHouse Loom",
+    "repo": "ClickHouse/loom",
+    "category": "Agents and Automation",
+    "description": "Shared memory, code index and docs for coding agents on one server; lessons get flagged when the code they name changes.",
+    "rising": true
   }
 ]
