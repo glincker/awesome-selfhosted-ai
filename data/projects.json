@@ -2241,5 +2241,11 @@
     "repo": "Generated-Computers/Locals",
     "category": "LLM Runtimes and Inference",
     "description": "Local LLM server for Apple Silicon that runs many agents at once, with OpenAI, Anthropic and Ollama compatible APIs."
+  },
+  {
+    "name": "Agent Swarm",
+    "repo": "desplega-ai/agent-swarm",
+    "category": "Agents and Automation",
+    "description": "Lead agent routes work from Slack, GitHub, Linear or email to worker agents that run in Docker containers."
   }
 ]
